@@ -1,0 +1,6 @@
+{
+  "name": "ADP Tracker",
+  "description": "ADP Tracker (Smart Expense Tracker) with mobile banking style UI, local SQLite storage, CSV import/export, monthly budgets, K-means clustering, Apriori association rules, and Isolation Forest anomaly detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
