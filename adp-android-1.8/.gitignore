@@ -1,0 +1,7 @@
+*.jks
+*.keystore
+*.p12
+*.pem
+*-unsigned.apk
+*.idsig
+ADP-Tracker-1.8.apk
